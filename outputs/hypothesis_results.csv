@@ -1,0 +1,2 @@
+Test,Column,T Statistic,P Value,Alpha,Conclusion
+Independent T-Test,Age,-0.1039418160745974,0.9172368663550376,0.05,Fail to Reject Null Hypothesis
